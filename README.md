@@ -2,7 +2,7 @@
 
 Portfolio personal con temática original de **creación de personaje de un RPG de fantasía oscura**. Hecho a mano con HTML, CSS y JavaScript, sin frameworks ni herramientas de build.
 
-🔗 **https://jadm03.github.io/portfolio/**
+🔗 **https://jadm03.github.io/Portfolio/**
 
 ## Qué tiene
 
