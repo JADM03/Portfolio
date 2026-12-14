@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Joaquín Duboscq · Desarrollador Web Junior</title>
+  <meta name="description" content="Portfolio de Joaquín Duboscq, desarrollador web junior en Madrid. TypeScript, React, Node.js y Firebase.">
+  <meta property="og:title" content="Joaquín Duboscq · Desarrollador Web Junior">
+  <meta property="og:description" content="El portfolio de un desarrollador web junior, con alma de RPG.">
+  <meta name="theme-color" content="#0b0a09">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2l5 9-5 19-5-19z' fill='%23f59e0b'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    // Antes de pintar: movimiento reducido e intro ya vista.
+    (function () {
+      var d = document.documentElement;
+      d.classList.add('js');
+      if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) d.classList.add('reduced-motion');
+      try { if (sessionStorage.getItem('introVista') === '1') d.classList.add('intro-vista'); } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <canvas id="brasas" aria-hidden="true"></canvas>
+
+  <div id="intro" class="intro" role="dialog" aria-label="Introducción">
+    <div class="intro-band">
+      <p class="intro-name">Joaquín Duboscq</p>
+    </div>
+    <button class="intro-skip" type="button">Saltar ›</button>
+  </div>
+
+
+  <header class="topbar">
+    <a class="brand" href="#ficha" aria-label="Ir al inicio">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2l5 9-5 19-5-19z"/></svg>
+      <span>J. Duboscq</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">
+      <span class="sr-only">Abrir menú</span><span class="bars" aria-hidden="true"></span>
+    </button>
+    <nav id="menu" class="menu" aria-label="Secciones">
+      <a href="#ficha">Ficha</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#proyecto">Proyecto</a>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#contacto">Contacto</a>
+      <a class="btn btn-small" href="Joaquin-Duboscq-CV.pdf" download>Descargar CV</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. Ficha -->
+    <section id="ficha" class="section ficha">
+      <div class="ficha-grid">
+        <figure class="portrait">
+          <div class="frame">
+            <img src="retrato.jpg" alt="Retrato de Joaquín Duboscq" width="320" height="400">
+          </div>
+          <figcaption>Personaje creado</figcaption>
+        </figure>
+        <div class="sheet panel">
+          <p class="sheet-label">Nombre</p>
+          <h1 class="name">Joaquín Alejandro Duboscq Martínez</h1>
+          <p class="role">Desarrollador Web Junior · Madrid</p>
+          <p class="intro-text" data-field="profile.intro"></p>
+          <dl class="attributes" data-render="attributes"></dl>
+          <div class="cta-row">
+            <a class="btn" href="#proyecto">Ver mi gesta</a>
+            <a class="btn btn-ghost" href="Joaquin-Duboscq-CV.pdf" download>Descargar CV</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Habilidades -->
+    <section id="habilidades" class="section">
+      <div class="section-head">
+        <p class="eyebrow">Habilidades</p>
+        <h2 class="title">Atributos y equipo</h2>
+        <p class="lead">Pasa el ratón (o toca) cada pieza para ver dónde la he usado.</p>
+      </div>
+      <div class="equipment" data-render="skills"></div>
+    </section>
+
+    <!-- 3. Proyecto -->
+    <section id="proyecto" class="section">
+      <div class="section-head">
+        <p class="eyebrow">Proyecto</p>
+        <h2 class="title">Gesta principal</h2>
+      </div>
+      <article class="quest panel" data-render="project"></article>
+    </section>
+
+    <!-- 4. Sobre mí -->
+    <section id="sobre-mi" class="section">
+      <div class="section-head">
+        <p class="eyebrow">Sobre mí</p>
+        <h2 class="title">Trasfondo</h2>
+        <p class="lead">Antes del código hubo escenarios, debates y viajes. Todo suma al personaje.</p>
+      </div>
+      <ol class="timeline" data-render="lore"></ol>
+    </section>
+
+    <!-- 5. Contacto -->
+    <section id="contacto" class="section">
+      <div class="section-head">
+        <p class="eyebrow">Contacto</p>
+        <h2 class="title">Invocar</h2>
+        <p class="lead">¿Buscas a alguien para prácticas o un puesto junior? Deja tu señal.</p>
+      </div>
+      <div class="seals">
+        <a class="seal" href="mailto:jduboscq03@gmail.com"><span class="seal-label">Email</span><span class="seal-value">jduboscq03@gmail.com</span></a>
+        <a class="seal" href="https://www.linkedin.com/in/joaquinduboscq" target="_blank" rel="noopener"><span class="seal-label">LinkedIn</span><span class="seal-value">joaquinduboscq</span></a>
+        <a class="seal" href="https://github.com/JADM03" target="_blank" rel="noopener"><span class="seal-label">GitHub</span><span class="seal-value">JADM03</span></a>
+        <a class="seal" href="Joaquin-Duboscq-CV.pdf" download><span class="seal-label">CV</span><span class="seal-value">Descargar PDF</span></a>
+      </div>
+      <p class="phone">o llama al <a href="tel:+34664394378">+34 664 394 378</a></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Hecho a mano con HTML, CSS y JavaScript por Joaquín Duboscq · 2026</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="main.js"></script>
+  <script src="effects.js"></script>
+</body>
+</html>
