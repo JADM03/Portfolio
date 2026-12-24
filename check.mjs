@@ -45,7 +45,7 @@ expect('teléfono', C.phone, '+34 664 394 378');
 expect('github', C.github, 'https://github.com/JADM03');
 expect('linkedin', C.linkedin, 'https://www.linkedin.com/in/joaquinduboscq');
 expect('cv', C.cv, 'Joaquin-Duboscq-CV.pdf');
-expect('repo', P.project && P.project.repo, 'https://github.com/JADM03/A');
+expect('repo', P.project && P.project.repo, 'https://github.com/JADM03/GameFeed');
 expect('nombre', P.profile && P.profile.name, 'Joaquín Alejandro Duboscq Martínez');
 for (const f of ['retrato.jpg', 'Joaquin-Duboscq-CV.pdf', 'index.html', 'main.js', 'styles.css']) {
   if (!existsSync(join(dir, f))) fail(`no existe portfolio/${f}`);
@@ -72,7 +72,7 @@ const mustHave = [
   'GameFeed', 'Universidad de Palermo', 'DigitechFP', 'THAIMUN', 'PANAMUN', 'Ecuador',
   'Habilidades', 'Proyecto', 'Sobre mí', 'Contacto',
   'href="mailto:jduboscq03@gmail.com"', 'href="Joaquin-Duboscq-CV.pdf"',
-  'href="https://www.linkedin.com/in/joaquinduboscq"', 'href="https://github.com/JADM03/A"',
+  'href="https://www.linkedin.com/in/joaquinduboscq"', 'href="https://github.com/JADM03/GameFeed"',
 ];
 for (const t of mustHave) if (!dom.includes(t)) fail(`falta en la página: ${t}`);
 

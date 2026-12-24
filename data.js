@@ -48,7 +48,7 @@ window.PORTFOLIO = {
     {
       group: 'Herramientas', slot: 'Inventario',
       items: [
-        { name: 'Git y GitHub', icon: 'scroll', note: 'Más de 300 commits en GameFeed, trabajo con ramas.' },
+        { name: 'Git y GitHub', icon: 'scroll', note: 'Control de versiones de GameFeed, trabajo con ramas.' },
         { name: 'GitHub Actions', icon: 'scroll', note: 'Tarea automática que ejecuta la ingesta de GameFeed y publica en GitHub Pages.' },
         { name: 'Linux', icon: 'scroll', note: 'Terminal y administración básica en el ciclo de DAW.' },
         { name: 'VS Code', icon: 'scroll', note: 'Mi editor de cada día.' },
@@ -62,12 +62,12 @@ window.PORTFOLIO = {
     name: 'GameFeed',
     tagline: 'App tipo TikTok de tráilers de videojuegos',
     meta: 'Proyecto personal · 2026 · en desarrollo',
-    repo: 'https://github.com/JADM03/A',
+    repo: 'https://github.com/JADM03/GameFeed',
     achievements: [
       'Pipeline en Node.js + GitHub Actions que importa datos de Steam cada 6 horas y los publica como JSON en GitHub Pages, sin coste de servidor.',
       'Catálogo de hasta 5.000 juegos con precios por región, etiquetas de la comunidad y búsqueda en vivo en la tienda de Steam.',
       'Cuentas de usuario y carrito sincronizado con Firebase; feed personalizado según lo que ve cada usuario.',
-      'Más de 300 commits, con el diseño y la planificación documentados por fases.',
+      'Más de 1.300 tests automáticos que se ejecutan en cada push, con el diseño documentado por fases.',
     ],
     tags: ['TypeScript', 'React Native', 'Expo', 'Firebase', 'Node.js', 'GitHub Actions'],
     // Añade capturas así: { src: 'capturas/feed.jpg', alt: 'Feed de tráilers' }
