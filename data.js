@@ -12,7 +12,7 @@ window.PORTFOLIO = {
   // Filas de la ficha de personaje. "bar" (0–100) dibuja una barra de ámbar.
   attributes: [
     { label: 'Clase', value: 'Desarrollador Web' },
-    { label: 'Origen', value: 'Actor de Buenos Aires' },
+    { label: 'Origen', value: 'Neuquén, Argentina' },
     { label: 'Nivel', value: '2.º de DAW' },
     { label: 'Reino', value: 'Madrid' },
     { label: 'Español', value: 'Nativo', bar: 100 },
